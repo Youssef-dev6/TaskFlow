@@ -1,6 +1,7 @@
 FROM php:8.5-apache
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates \
     libicu-dev \
     libzip-dev \
     libpng-dev \
@@ -40,3 +41,4 @@ RUN mkdir -p storage/framework/cache storage/framework/sessions storage/framewor
 EXPOSE 10000
 
 CMD ["apache2-foreground"]
+
