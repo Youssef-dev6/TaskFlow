@@ -1,0 +1,87 @@
+/* TaskFlow global application styles */
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Better responsive images */
+img,
+svg {
+  max-width: 100%;
+}
+
+/* Form elements */
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* Smooth interactions */
+a,
+button,
+input,
+textarea,
+select {
+  transition-duration: 200ms;
+}
+
+/* Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 20px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Mobile layout */
+@media (max-width: 640px) {
+  body {
+    min-width: 320px;
+  }
+
+  input,
+  textarea,
+  select {
+    max-width: 100%;
+  }
+}
+
+/* Dark mode scrollbar */
+html.dark * {
+  scrollbar-color: #454955 transparent;
+}
+
+html.dark *::-webkit-scrollbar-thumb {
+  background: #454955;
+}

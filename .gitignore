@@ -1,0 +1,26 @@
+﻿# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+frontend/dist-ssr/
+backend/public/build/
+
+# Logs and temporary files
+*.log
+.todo-list-dev-pids.json
+
+# Local editor settings
+.vscode/
+.idea/
